@@ -1,0 +1,726 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Call #1 Value & Spoken Script Playbook · Converts Better</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --card: #111827;
+      --panel: #172033;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --blue: #3b82f6;
+      --blue-bg: rgba(59, 130, 246, 0.14);
+      --green: #22c55e;
+      --green-bg: rgba(34, 197, 94, 0.13);
+      --amber: #f59e0b;
+      --amber-bg: rgba(245, 158, 11, 0.14);
+      --red: #ef4444;
+      --red-bg: rgba(239, 68, 68, 0.13);
+      --purple: #a855f7;
+      --purple-bg: rgba(168, 85, 247, 0.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.58;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 24px 18px 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .hero {
+      background: linear-gradient(145deg, #131c31 0%, #0f172a 100%);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .head-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    .pill-brand {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: #60a5fa;
+      background: var(--blue-bg);
+      border: 1px solid rgba(96, 165, 250, 0.35);
+      padding: 3px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 23px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: #fff;
+    }
+    .hero-sub {
+      margin: 5px 0 0;
+      font-size: 13.5px;
+      color: #cbd5e1;
+      max-width: 760px;
+    }
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+    .nav-pill {
+      text-decoration: none;
+      font-size: 12px;
+      font-weight: 700;
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 8px;
+      transition: all 0.14s;
+    }
+    .nav-pill:hover {
+      background: rgba(59, 130, 246, 0.18);
+      border-color: rgba(96, 165, 250, 0.45);
+      color: #fff;
+    }
+    .nav-pill.doc-pill {
+      color: #86efac;
+      background: rgba(34, 197, 94, 0.13);
+      border-color: rgba(34, 197, 94, 0.38);
+    }
+    .search-row {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .search-input {
+      width: 100%;
+      background: #0b1120;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 10px;
+      padding: 11px 14px;
+      color: #fff;
+      font-size: 13.5px;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .tab-btn {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+      padding: 7px 13px;
+      border-radius: 9px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.14s;
+    }
+    .tab-btn:hover { background: rgba(255, 255, 255, 0.08); color: #fff; }
+    .tab-btn.active {
+      background: var(--blue);
+      border-color: var(--blue);
+      color: #fff;
+    }
+    .rule-banner {
+      background: var(--amber-bg);
+      border: 1px solid rgba(245, 158, 11, 0.38);
+      border-left: 4px solid var(--amber);
+      border-radius: 12px;
+      padding: 13px 16px;
+      font-size: 13.5px;
+      color: #fef3c7;
+    }
+    .section-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-size: 17.5px;
+      font-weight: 800;
+      color: #fff;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .badge-red { background: var(--red-bg); color: #fca5a5; border: 1px solid rgba(239, 68, 68, 0.4); }
+    .badge-blue { background: var(--blue-bg); color: #93c5fd; border: 1px solid rgba(59, 130, 246, 0.4); }
+    .badge-green { background: var(--green-bg); color: #86efac; border: 1px solid rgba(34, 197, 94, 0.4); }
+    .badge-purple { background: var(--purple-bg); color: #d8b4fe; border: 1px solid rgba(168, 85, 247, 0.4); }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    @media (max-width: 820px) { .grid-2 { grid-template-columns: 1fr; } }
+
+    .mistake-card {
+      background: var(--red-bg);
+      border: 1px solid rgba(239, 68, 68, 0.36);
+      border-radius: 11px;
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .mistake-title {
+      font-weight: 800;
+      font-size: 13.5px;
+      color: #fecaca;
+    }
+    .mistake-body {
+      font-size: 13px;
+      color: #f1f5f9;
+    }
+
+    .tp-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--blue);
+      border-radius: 11px;
+      padding: 13px 15px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .tp-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    .tp-num {
+      font-size: 11px;
+      font-weight: 800;
+      color: #93c5fd;
+      background: var(--blue-bg);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+    .tp-q {
+      font-size: 11px;
+      font-weight: 700;
+      color: #fcd34d;
+    }
+    .tp-title {
+      font-weight: 800;
+      font-size: 14px;
+      color: #fff;
+    }
+    .tp-body {
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .beat-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--green);
+      border-radius: 12px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+    .beat-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .beat-title {
+      font-size: 15.5px;
+      font-weight: 800;
+      color: #fff;
+      margin: 0;
+    }
+    .stage-note {
+      font-size: 12.5px;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.3);
+      border-radius: 8px;
+      padding: 7px 11px;
+    }
+    .spoken-box {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      border-left: 3px solid var(--green);
+      border-radius: 10px;
+      padding: 12px 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .spoken-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .spoken-lbl {
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: #4ade80;
+      letter-spacing: 0.04em;
+    }
+    .copy-btn {
+      background: rgba(34, 197, 94, 0.16);
+      border: 1px solid rgba(34, 197, 94, 0.42);
+      color: #86efac;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: rgba(34, 197, 94, 0.28); color: #fff; }
+    .spoken-text {
+      font-size: 13.5px;
+      color: #f8fafc;
+      white-space: pre-line;
+    }
+    code {
+      background: rgba(255, 255, 255, 0.08);
+      padding: 1px 5px;
+      border-radius: 4px;
+      font-size: 12.5px;
+      color: #93c5fd;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="head-row">
+        <div>
+          <span class="pill-brand">Call #1 Value &amp; Spoken Script Playbook</span>
+          <h1>The 16 "Why It Works" Talking Points &amp; Unified Call #1 Script</h1>
+          <p class="hero-sub">Zero call-center fluff. Every time we ask a client for something on Onboarding Call #1 (25–30 mins), explain the 1-sentence mechanical reason why Google Maps, Google Search, and ChatGPT reward it.</p>
+        </div>
+        <div class="nav-pills">
+          <a class="nav-pill doc-pill" href="https://docs.google.com/document/d/1NUTcUS6Ct3WsryRgrbt7uYxv0hwfMW8h1H-v4gA0xk8/edit" target="_blank">📄 Open Google Doc</a>
+          <a class="nav-pill" href="https://jimmyconvertsbetter.github.io/cb-onboarder-sops-8a4f2c/?v=5" target="_blank">↗ SOP 1 Tick-Box Checklist</a>
+          <a class="nav-pill" href="https://onboarding.convertsbetterhq.com/sop" target="_blank">↗ Call #1 Button Screenshots</a>
+          <a class="nav-pill" href="https://jimmyconvertsbetter.github.io/cb-onboarder-training-4d8e2b/?v=24" target="_blank">↗ Academy</a>
+          <a class="nav-pill" href="https://jimmyconvertsbetter.github.io/cb-objections-playbook-7e2c1a/?v=10" target="_blank">↗ Scripts</a>
+          <a class="nav-pill" href="https://jimmyconvertsbetter.github.io/cb-knowledge-base-5c8a2e/?v=18" target="_blank">↗ Knowledge Base</a>
+          <a class="nav-pill" href="https://jimmyconvertsbetter.github.io/cb-all-links-1a9c4e/?v=4" target="_blank">↗ All Links</a>
+        </div>
+      </div>
+
+      <div class="search-row">
+        <input id="q" class="search-input" type="text" placeholder="Search any talking point, Q1–Q15 question, or spoken script line (e.g. coffee typo, handcuffs, Olympic swimmer, Harvard, W-9, backlinks, 30 days, robot)..." oninput="render()" />
+        <div class="tabs">
+          <button class="tab-btn active" data-tab="all" onclick="setTab('all')">All Sections</button>
+          <button class="tab-btn" data-tab="mistakes" onclick="setTab('mistakes')">4 Mistakes to Avoid</button>
+          <button class="tab-btn" data-tab="points" onclick="setTab('points')">16 Talking Points (Why It Works)</button>
+          <button class="tab-btn" data-tab="script" onclick="setTab('script')">Spoken Call #1 Script (Beats 1–5)</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="rule-banner">
+      <strong>Delivery Rule (Zero Call-Center Energy):</strong> Talk like a calm, sharp business peer — never pitchy, never rushed, and never fake cheerleader lines (<em>never say "Super excited to welcome you to the family!" or "You crushed it!"</em>). Keep Call #1 to <strong>25–30 minutes</strong>: lock in the core basics together, explain the mechanical <em>Why</em>, and click <code>Email Form Link to Client</code> so they finish remaining details at their own pace.
+    </div>
+
+    <div id="content" style="display:flex;flex-direction:column;gap:18px;"></div>
+  </div>
+
+  <script>
+    const MISTAKES = [
+      {
+        title: "1. NEVER Fire the 1-Click Google Business Request Cold at Minute 1",
+        body: "Even though the GBP card sits at the top of Manager view, never ambush a client for Google Business access before rapport and framing. Open face-to-face with the 60-second 3-Call Roadmap first, walk the form basics on Screen-Share, and fire 'Send 1-Click Google Business Request' at Beat 3 (right after emailing their saved form link)."
+      },
+      {
+        title: "2. NEVER Read Form Boxes Like an Airport Security Checklist With Zero 'Why'",
+        body: "Never rattle off scraped services and prices without asking: (a) their Top 3 priority money-maker services in their own words, (b) explicit permission ('Are you comfortable having these price ranges public-facing online on the site?'), (c) which exact suite/address (e.g. 600-2 vs 600-6) matches official IRS tax docs, and (d) every current employee's legal first & last name matching their certificates."
+      },
+      {
+        title: "3. NEVER Call Q13 Verification Outlinks 'Backlinks' (& Clarify Trade Words Live)",
+        body: "Outbound links from our site to a state license board, BBB, NPI, or Chamber are 1-hop outbound verification links — NEVER call them 'backlinks' (cheap agency 'backlinks' are inbound spam we tell clients to shut off!). Also double-check any unclear trade term right on the call (e.g. 'wheel repair', 'online booking system')."
+      },
+      {
+        title: "4. NEVER Skip the Closing Value & Expectation Block (Beat 5)",
+        body: "Every client must leave Call #1 knowing: the 3-call roadmap, zero-handcuffs 100% ownership, two-step billing triggers ($0/mo until Go-Live approval), the 3 core automations (<1m coffee-typo SMS + missed-call text-back + review drip), the plain A2P compliance draft warning, 3 fresh photos/month, the clients.convertsbetter.com Chat habit, and waiting for our 2× 60s YouTube scripts."
+      }
+    ];
+
+    const POINTS = [
+      {
+        num: "1 of 16", q: "Beat 1 · Face-to-Face",
+        title: "Face-to-Face 3-Call Roadmap Before Touching Screen-Share (~60s)",
+        body: "Stay face-to-face before sharing screen and lay out the sequence: Today (Call #1, ~25m) confirm basics + email saved form link -> Build (~7 days AFTER form is finished) -> Call #2 (Website Presentation): thumbs-up = 1-click domain connect & launch (Month 1 starts); tweaks wanted = Call #3 (Go Live & DNS) 3–4 days later. Nothing ever goes live without explicit approval."
+      },
+      {
+        num: "2 of 16", q: "Beat 1 · Company Motto",
+        title: "'No Handcuffs / Clients Voluntarily Pay Us' Motto",
+        body: "Most owners have been burned by agencies. State plainly: our whole goal is to be the only agency where clients voluntarily pay us each month because we make them money ($1 in -> $5 back). Zero lock-in — they own 100% of their website, phone number, and leads. If they ever leave, we hand them the site."
+      },
+      {
+        num: "3 of 16", q: "Beat 2 · Strategy",
+        title: "Two Levers, Locked Above-the-Fold, 'Olympic Swimmer' & Zero Lost Rankings",
+        body: "Lever 1 (Conversion, 2–5x leads): Homepage above-the-fold is locked (exact #1 service + #1 city headline, clickable Google reviews, fast lead form on right), while colors/copy/below-the-fold stay open. Lever 2 (More Surfaces): Google Maps, Page 1, AI Overview, downstream ChatGPT/Claude/Perplexity. Founders Edward & Fatih bring national enterprise SEO (like QuickBooks) locally — like an Olympic swimmer in a kiddie pool (local bar is 3/100; Month 1 = 80–90). Plus we deep-scan & inherit every existing ranking URL before DNS cutover."
+      },
+      {
+        num: "4 of 16", q: "Q1 & Q12",
+        title: "1-to-1 Machine Hygiene, Exact 4-Digit Year & 30-Day Maps Marination",
+        body: "Public name on Q1 does NOT need to match IRS LLC name, but GBP and website must match 1-to-1 character-for-character. Use the 'Founded 2016 vs. 10 years ago' New Year mismatch analogy. Once matched 1-to-1, it must marinate in Google's brain for 30 days for Google Maps trust to unlock (while site/AI pages climb right away) — tell them NOT to edit their GBP name or hours themselves!"
+      },
+      {
+        num: "5 of 16", q: "Q1–Q2 & Q6–Q7",
+        title: "Real Storefront Pin vs. Service-Area & Strict Geo-Fence (+ Exclusions)",
+        body: "Never hide a real staffed shop/clinic address (crashes Maps rankings), never use a PO Box, and verify which suite (e.g. 600-2 vs 600-6) matches official IRS tax docs. Lock #1 main city + up to 8 high-value suburbs — AND explicitly ask which nearby towns/neighborhoods they DO NOT want so we exclude bad drives."
+      },
+      {
+        num: "6 of 16", q: "Q4 & Q15",
+        title: "Carrier-Approved A2P Number, Multi-Phone Forwarding & 3 Core Automations",
+        body: "Dedicated local number owned 100% by them (registered via IRS EIN CP-575/147C or signed W-9; 5–14 days; ~30–40% get a routine first-try carrier resubmit — nothing wrong, never billed early). Existing main/800 number stays untouched; calls/texts forward to multiple phones (800, front desk, cell, sales rep). Powers: (1) ~45s MIT 4x close-rate SMS + 30s intentional 'coffee typo' double-text (no clunky Day-1 AI chatbot; custom AI booking only at Month 3–4 once trained on real chats), (2) Missed-Call Text-Back, (3) 1-Click Request Review 12-month drip."
+      },
+      {
+        num: "7 of 16", q: "Q8",
+        title: "Top-3 Money Services in Their Own Words, '1+8' GBP Categories & 80% Throttle",
+        body: "Ask the owner in their own words for their Top 3 profit-per-hour services. Google Business gives 1 primary + 8 secondary = 9 literal keyword categories; dumping 20 services on Day 1 looks like spam, so we attack in waves via a Search Volume × Profit Matrix. Warn busy shops to flag us at 80% capacity so we hold #1 spots in Maintenance Mode."
+      },
+      {
+        num: "8 of 16", q: "Q8 & Q9",
+        title: "Honest Public Price Tables Hydrate Google/ChatGPT + Explicit Display Consent",
+        body: "Structured local price tables ($65–$85, $2,800–$6,000, or minimum visit fee) make Google AI Overview & ChatGPT recommend them even on '[service] near me' searches. Sits in a clean table (not '$50,000 UPFRONT' on hero); private packages & 20% phone-close discounts stay OFF. ALWAYS ask explicitly: 'Are you comfortable having these price ranges public-facing online on the site?' Upgrade weak 15-min free consults to 'Free 30–60 Min Consultation ($300 Value)'."
+      },
+      {
+        num: "9 of 16", q: "Q10",
+        title: "'What You Do NOT Offer' & Anti-Overthinking Release Valve",
+        body: "Capture hard exclusions / red-flag callers they hate, then use the release valve so the call never stalls: 'Literally just whatever jumps out right away — if nothing comes to mind immediately, we don't need it, we're good.'"
+      },
+      {
+        num: "10 of 16", q: "Q3 & Q11",
+        title: "Never Break a Working Booking Flow & Keep Shopify / 3rd-Party Scripts Separate",
+        body: "'We never interrupt a functioning system.' Existing Acuity / Vagaro / JaneApp / Mindbody / POS calendars stay untouched: our form captures the lead first for instant 1m text-back, then links cleanly out to their booking URL (zero passwords, zero heavy third-party embed scripts slowing pages, zero Shopify stores mixed onto local service domains)."
+      },
+      {
+        num: "11 of 16", q: "Q13",
+        title: "1-Hop Verification Links ('Harvard == $25 Course'), Full Staff Roster & LinkedIn",
+        body: "NEVER call these 'backlinks'! Hyperlinking '#1234' 1 hop out to a state license board, NPI, BBB, Chamber, manufacturer installer list, or even a $25 30-min community college course / $5 entrepreneurs club carries the EXACT same machine verification weight as a Harvard diploma. Collect every current employee's legal first & last name matching certificates + LinkedIn (trusted due to passport/camera anti-bot checks)."
+      },
+      {
+        num: "12 of 16", q: "Q14",
+        title: "Raw Industry-Jargon Voice Brain Dump & Emailing Saved Form Link (25–30m Pace)",
+        body: "Click 'Email Form Link to Client' (zero password, auto-saved) and highlight the Q14 mic button (auto-saves every 15s). Coach them NOT to polish it for customers: speak 2–3 mins in raw trade lingo about tough jobs fixed, equipment/brands used, and local quirks to beat generic AI slop. Remind them our ~7-day build clock starts once the form is finished."
+      },
+      {
+        num: "13 of 16", q: "Q5",
+        title: "Review Velocity (40 Beats 700), On-Site Photo GPS, Monthly 3 Photos & Free Takedowns",
+        body: "1–2 new reviews/week beats stagnant 700-review competitors after the 30-day match locks (never blast full lists Day 1; never 1–3★ review-gate; >90d regulars clicking 'Edit' refreshes review as brand-new). Customer review photo taken on-site ('even wall, ceiling, or foot') carries GPS proof. Q5 texts once a month for 3 fresh live photos (don't dump 15–20/week). Ask proactively about fake/non-customer 1–2★ reviews — free policy takedowns for active clients."
+      },
+      {
+        num: "14 of 16", q: "Beat 5 · Video",
+        title: "Two 60-Second Word-for-Word YouTube Scripts (~40% AIO Weight — 'Read Like a Robot')",
+        body: "Tell them NOT to shoot random videos now and zero YouTube channel grind is needed. Google AI Overview pulls ~40% of its weight from YouTube. After keyword research, we drop 2 word-for-word 60s scripts + free phone teleprompter guide in dashboard chat — zero charisma/lighting/editing, read off phone like a robot in their basement in 2 minutes."
+      },
+      {
+        num: "15 of 16", q: "Beat 3 · GBP",
+        title: "End-of-Walkthrough 1-Click GBP Request & Kicking Out Old Agencies",
+        body: "Switch off screen-share to Manager view AFTER the form walkthrough -> click 'Send 1-Click Google Business Request' -> read Business Name + Street Address + masked Gmail hint -> client taps Approve (flips green in 5s; repeat for 2nd office/practitioner GBP). Tell them to remove old SEO agencies from GBP immediately and stop outside backlink blasts, plus verify domain registrar & Google/M365 vs HostGator cPanel email."
+      },
+      {
+        num: "16 of 16", q: "Beats 1, 4 & 5",
+        title: "Plain A2P Draft Warning, Two-Step Billing Law, Dashboard Chat Habit & Call #2 Live",
+        body: "Warn upfront to ignore the plain temporary A2P carrier page. State Two-Step Billing clearly (setup balance on A2P submission; $0/mo monthly fee until they approve site & click 1-button DNS Go-Live). Train clients.convertsbetter.com Dashboard Chat habit ('look at the dashboard!'). Book Call #2 ~7–8 days out (+1d form + 7d build) via 'Client Time -> Move Meet -> 2. Website Presentation (45 min)'."
+      }
+    ];
+
+    const BEATS = [
+      {
+        beat: "Beat 1 (3 Mins · Before Sharing Screen)",
+        title: "Face-to-Face Open, 3-Call Roadmap, 'No Handcuffs' Motto & Plain A2P Draft Warning",
+        note: "Click 'Join Meet' from https://onboarding.convertsbetterhq.com ('Upcoming' tab), turn on Google Meet Recording & Transcription immediately, and stay face-to-face BEFORE sharing your screen. Check top status pills silently first — if Contract Unsigned is red and numbers match Sales, remind them in Beat 5; if numbers mismatch Sales, tell them NOT to sign and flag Jimmy post-call.",
+        blocks: [
+          {
+            label: "Spoken Script — Beat 1 (Opening & 60s Roadmap)",
+            text: `Hey [First Name], good to meet you — how's your day going? Awesome. I'm [Your Name], and I'm your main point of contact here from onboarding all the way through getting your new site live and ranking.
+
+Before I share my screen so we just focus on each other for a second, let me give you the quick 60-second picture of how today and the next week work so there are zero surprises:
+
+- Today's call is super straightforward — about 25 minutes. Every single question we verify today has a direct mechanical purpose for Google and the AIs — like X means you get Y, zero fluff. And you don't have to sit here typing out 20 prices or digging around for license numbers live — we'll confirm the main basics together, and then I'll email you this exact form with everything saved so you can finish the rest on your own time.
+- Using that info, our team builds out the first full version of your new site in about 7 days after you finish the form, and before we hang up today we'll put Call #2 — your Website Presentation — right on the calendar.
+- Nothing ever goes live without your explicit thumbs-up. On Call #2 we walk through the finished website together. If you love it right away, we connect your domain in one click and launch — that's Day 1 when Month 1 starts. If you want tweaks, we write everything down, implement them, and hop on one quick Call #3 three or four days later for your final stamp of approval.
+- Also, we know almost every business owner has been burned by agencies before. Our whole company motto is to be the only agency where clients voluntarily pay us each month because we make them money. There are zero handcuffs with us: you own 100% of your website, your phone number, and your leads. If you ever leave, we hand you the whole site. We want you staying for years because you're putting $1 in and getting $5 back.
+
+Oh — and one quick heads-up before we dive in so you don't freak out: while US phone carriers review your business texting registration over the next 5 to 14 days, our system puts up a super plain temporary compliance page strictly for the carrier bots to scan. We had one client log in early thinking it looked mid — if you stumble across that draft, ignore it completely, it's purely for carrier compliance, not your real website. Sound good?`
+          }
+        ]
+      },
+      {
+        beat: "Beat 2 (12–15 Mins · Cockpit Screen-Share View)",
+        title: "The Two Levers ('Olympic Swimmer') & Fast Q1–Q15 Form Walkthrough",
+        note: "Ensure Cockpit is on 'Screen-Share' mode (NEVER Manager mode), share ONLY that single browser tab, and zoom to 110%–125% so it is effortless to read.",
+        blocks: [
+          {
+            label: "Spoken Script — The Two Levers & Zero Lost Rankings",
+            text: `Before we run down the boxes here, two quick minutes on why we're asking for these 15 things so it all clicks:
+
+We're pulling two main levers for you at the same time.
+First is conversion rate — if 100 visitors hit a site and 5 become leads today, proper conversion turns that same 100 visitors into 15 or 20 leads. Almost nobody clicks around ten subpages on a local site — it's all the first 3 seconds above the fold on your homepage. So above the fold on our homepage is locked — that's our proven conversion template and what you're paying us for: exact #1 service in your #1 city at the top, clickable real Google reviews with photos people can verify, and a fast lead form right on the right. Below the fold, your brand colors, and your copy details make it feel 100% yours — and before we ever switch live, we deep-scan Google, ChatGPT, Claude, and Grok for every URL your old site already ranks for and inherit every single link so nothing ever breaks.
+
+Second lever is showing up across way more search surfaces — Google Maps, Google Page 1, Google's AI Overview box at the top, and downstream into ChatGPT, Claude, and Perplexity. Our founders Edward and Fatih come from competing nationally in SEO against massive enterprise sites like QuickBooks. Bringing that enterprise playbook down locally is honestly like putting an Olympic swimmer in a kiddie pool — if 0 to 100 is the scale, local competitors sit around a 3 out of 100. Month 1 we take you to 80 or 90, and 90 to 100 compounds month after month.
+
+Let's lock in the core basics together right here:`
+          },
+          {
+            label: "Q1, Q2 & Q3 — Public Name, 30-Day Marination, Storefront Pin & Old Domains",
+            text: `First, Q1 is the exact public business name you want matching 1-to-1 across your website and Google Business Profile — this does NOT have to be your IRS legal LLC name. Here's why 1-to-1 matters to machines: say a business opened in 2016 and writes "Founded 10 years ago" on their site while Google Business says "2016." On January 1st next year, "10 years ago" turns into 2017 — to a machine that's an instant mismatch and breaks trust. Once we match your website and Google Business 1-to-1 on every character and opening hour, it has to marinate in Google's brain for 30 days for Google Maps trust to unlock, while your website and AI Overview pages start climbing right away. So once we lock this in, don't edit your name or hours inside Google Business yourself — let us handle it.
+
+On Q2: do customers ever visit [Street Address + Suite] in person, or are you strictly mobile / home-based?
+(Note: If real staffed shop/clinic/office, ALWAYS select Yes — show publicly; never use a PO Box; if multiple suites exist, verify which suite matches their IRS tax document & Google Maps.)
+
+On Q3 — besides [currentdomain.com], did you ever own any older website domains in the past so we can redirect and carry their authority over?
+(If they mention Shopify/merch: explain we keep e-commerce stores separate on a clean link out so product pages never dilute local Google Maps rankings.)`
+          },
+          {
+            label: "Q4 — Front-Facing Number, Multi-Phone Forwarding & 'Coffee Typo' Speed-to-Lead",
+            text: `On Q4 — what phone number, or numbers, should incoming calls and texts forward to? If you have a front desk, an 800 line, your cell, or a new sales rep, we can forward to multiple phones and update it anytime.
+
+Here's how the phone setup works so you never worry about losing your number: your current number stays 100% yours and nothing changes on your trucks, cards, or for regulars — we never port or touch a working line. On your new website and Google Business Profile, we place a dedicated carrier-approved local number that YOU own, which forwards every call instantly to your phone(s).
+
+Everything routes through that front-facing number so three automations work for you automatically:
+1. Under-1-minute Speed-to-Lead: MIT did a big study showing if you reach a new lead within 60 seconds, you're 4x more likely to close them. About 45 seconds after an inquiry comes in, our number texts them like you personally wrote it — we even put a tiny deliberate typo in the first text, then send an asterisk correction 30 seconds later joking "*sorry, haven't had enough coffee today haha." Their guard drops right down, they know a real human got their message, they stop calling 4 competitors, and you get hours of breathing room to reply. (And we do NOT put clunky off-the-shelf AI booking chatbots on your Day-1 leads — if you ever want AI booking, we only build that 3 to 4 months in once it's trained on your real conversations.)
+2. Instant Missed-Call Text-Back whenever you're busy on a job and a call hits voicemail: "Hey sorry, tied up with a customer right now, I'll get back to you as soon as I can."
+3. A 1-click Request Review button in your dashboard that runs a gentle 12-month review drip whenever a lead turns into a happy customer.`
+          },
+          {
+            label: "Q5, Q6 & Q7 — Monthly 3 Fresh Photos, Review Velocity, Free Takedowns & Geo-Fence",
+            text: `Q5 is your direct cell just in case we ever need to reach you — and once a month our system texts that number asking you to text back 3 fresh photos taken live on site at your shop or job. Don't pull old archive photos and don't upload 15 or 20 photos every week because Google flags bulk dumps as spam — 3 fresh smartphone photos once a month has live GPS coordinates and timestamp metadata baked in, which proves to Google Maps you're active in the real world.
+
+Same thing with Google reviews: even if your biggest competitor has 600 or 700 old reviews and you have 40, getting 1 to 2 new reviews a week leapfrogs stale 700-review competitors within weeks after that 30-day match locks. (Pro tip: if a loyal regular reviewed you more than 90 days ago, having them click Edit and update it counts as a brand-new review — and if a customer snaps a quick photo on location, even of the wall, ceiling, or their foot, Google reads that GPS metadata as huge proof.) By the way, do you have any fake or non-customer 1-star or 2-star reviews right now? If a review violates Google's rules, we handle takedown filings free for active clients.
+
+Let's confirm your exact opening hours in Q6 for every location so they match Google 1-to-1. And in Q7: [Main City] is your #1 priority — outside of [Main City], what are the top 5 to 8 surrounding towns or suburbs where your best customers come from? And flip side: are there any nearby towns or neighborhoods you explicitly DO NOT want to drive to or get calls from so we exclude them?`
+          },
+          {
+            label: "Q8, Q9 & Q10 — Top-3 Money Services, 1+8 Categories, Public Price Consent & No-Go Rules",
+            text: `Okay, Q8 — you don't need to sit here reciting 20 prices right now, you can fill out the full list on the link I email you. Right now, in your own words: what are your Top 3 services that make you the most profit for the least time, that you want more customers for first?
+
+Here's why the order matters: Google Business gives us 9 literal categories total — 1 primary and 8 secondary — and those 9 categories are the search keywords Google Maps ranks you for. Dumping 20 services on Day 1 looks like spam, so we run a search-volume-versus-profit matrix and attack in waves — top money-makers first, then wave two and wave three. (And if you ever worry about getting booked out too far, just tell us when you hit 80% capacity — don't wait till 100% — and we'll hold you in Maintenance Mode.)
+
+Now why Q8 asks for honest price ranges — like $X to $Y, per-visit rates, or a minimum service fee: Google's AI Overview and ChatGPT love clean local pricing tables to "hydrate" your business data. Even when a buyer searches "[service] near me" without asking price, Google and ChatGPT recommend the business with real-world pricing over competitors hiding everything. It won't be plastered on the hero like "$50,000 UPFRONT" to scare people off — it sits in a clean service table for Google and AI's eyes, while any private multi-visit packages or 20% phone-close discounts stay completely OFF the site. Are you comfortable having public-safe price ranges like that on the site?
+
+Q9: Do you have a simple evergreen first-time offer or free consult/estimate? (If free 15-min consult on high-ticket service: "Let's make that a 30- or 60-minute initial consultation and anchor what it's genuinely worth in dollars — like Free Consultation ($300 Value) — so it feels substantial.")
+
+Q10: Are there any services competitors do that you DO NOT offer, or red-flag callers you never want? Literally just whatever jumps to mind right away — if nothing comes to mind immediately, we don't need it, we're good.`
+          },
+          {
+            label: "Q11–Q15 — Booking Links, 4-Digit Year, 'Harvard == $25 Course', Voice Mic & Email Form Link",
+            text: `Q11 — if customers book online through Acuity, Vagaro, JaneApp, Mindbody, or your POS, we never touch or interrupt a working system. Our form captures the lead first so instant text-back runs, and links cleanly out to your booking calendar with zero passwords needed and zero heavy third-party scripts slowing down your pages.
+
+Q12 — what is the exact 4-digit year the business opened? Remember, Google and AI engines need the exact year like 2018 rather than "over 8 years" so it never drifts when the calendar turns.
+
+Let me show you the last three boxes real quick before I email this saved link straight to you:
+- Q13 (Licenses, Memberships & Team Roster): When Google and AI bots scan your page, they click ONE hop out to third-party sites you cannot edit yourself. Writing "License #1234" in plain text means nothing — hyperlinking #1234 one hop out to a state board, BBB, Chamber of Commerce, NPI, manufacturer installer list, or even a $25 30-minute community college course or $5/year local entrepreneurs club carries the EXACT same verification weight to Google as a Harvard diploma! Also list every current employee's real legal first and last name matching their certificates, plus any LinkedIn profiles — LinkedIn is the one profile you control that Google trusts equally because LinkedIn enforces strict passport and camera ID anti-bot checks.
+- Q14 (Owner Brain Dump — Microphone Button): When you open the link I'm emailing you, just tap the big microphone button on Q14 and talk for 2 or 3 minutes — it auto-saves every 15 seconds even if your phone dies. Don't polish it for customers: talk in raw industry terminology only a pro knows — 2 or 3 tough jobs another company messed up that you solved, exact equipment or brands you use, and local quirks in your area.
+- Q15 (IRS EIN Letter / W-9 Photo): Drop a clear photo or PDF of your IRS EIN confirmation letter (CP-575 or 147C) or a signed W-9 showing your EIN, business name, and address so carriers match it character-for-character. (And quick heads-up: ~30 to 40% of the time carriers reject A2P on the first try for random compliance reasons — nothing you or we did wrong, we just resubmit it, and you're never billed early.)
+
+[Click 'Email Form Link to Client' right at the bottom!]
+Boom — I just emailed that saved link right to you, zero password needed, everything we typed is already saved. Just try to wrap that up today or tomorrow, because we need about 7 days to build your site after that form is finished.`
+          }
+        ]
+      },
+      {
+        beat: "Beat 3 (2 Mins · Switch Off Screen-Share to Manager View)",
+        title: "End-of-Walkthrough 1-Click Google Business Request & Kicking Out Old Agencies",
+        note: "Pause screen-share (or switch off-camera) to 'Manager' view -> verify Target Google Business Profile Name + Street Address -> click 'Send 1-Click Google Business Request'. Repeat via 'Change Profile' for any 2nd office or solo practitioner GBP. Use 'Manual invite backup' -> welcome@convertsbetter.com ONLY if an old agency owns that Gmail.",
+        blocks: [
+          {
+            label: "Spoken Script — Beat 3 (1-Click GBP Approval, Kick Old Agencies & Domain/Email Check)",
+            text: `Now let's connect your Google Business Profile the easy way so you don't have to dig through Google's menus. I just sent a 1-click official Google management request for [Business Name] at [Street Address] — Google sent the approval email to your [xx...@gmail.com] inbox. Go ahead and open that email on your phone or computer and tap Approve — my screen checks every 5 seconds and turns green right away... Boom, connected!
+
+One huge guardrail while we're talking Google Business: if there's any old SEO or marketing agency still listed under your Google Business "People and access" — even if you're running out an old contract — remove them right now and tell them to stop building any backlinks. Cheap outsourced agency backlinks poison your domain and fight against everything we're setting up.
+
+And quick check so Launch Day next week is smooth: where is your domain registered — like GoDaddy, Namecheap, or Spaceship — and is your company email on Google/Microsoft or hosted somewhere like HostGator cPanel? Don't give us any passwords — just make sure you know your login for next week, and if you're on cPanel email Fatih protects your email settings so nothing skips a beat.`
+          }
+        ]
+      },
+      {
+        beat: "Beat 4 (1 Min · Back on Screen-Share View)",
+        title: "Book Call #2 (2. Website Presentation) Live in the Same Meet Room",
+        note: "Switch Cockpit back to 'Screen-Share' -> scroll to 'Schedule Next Call (Same Google Meet Room)' -> click 'Client Time' -> pick a white open slot ~7–8 days out (+1 day for form completion + 7 days build) -> click 'Move Meet -> 2. Website Presentation (45 min)'.",
+        blocks: [
+          {
+            label: "Spoken Script — Beat 4 (Locking Call #2 Live)",
+            text: `Let's lock in Call #2 on the calendar right now so our build team has a hard deadline to present your first full build. Giving you today/tomorrow to finish that form plus 7 days for our build — looking at [Day, Date] at [Time] your time, how does that work for you? Awesome — I just updated this exact calendar invite, so it'll use this exact same Google Meet link.`
+          }
+        ]
+      },
+      {
+        beat: "Beat 5 (2 Mins · Paste https://clients.convertsbetter.com in Chat)",
+        title: "Bookmarking clients.convertsbetter.com, Two-Step Billing & 2× 60s 'Read Like a Robot' Scripts",
+        note: "Paste https://clients.convertsbetter.com into Google Meet chat, tour for 60 seconds, then click 'End meeting for all', keep 'Mark Onboarding Complete' unchecked until their 15-question form is submitted, and click 'Upload Call' on https://onboarding.convertsbetterhq.com.",
+        blocks: [
+          {
+            label: "Spoken Script — Beat 5 (Dashboard Chat Habit, Billing Transparency & 2× 60s Scripts)",
+            text: `Last two minutes — go ahead and open https://clients.convertsbetter.com from the chat right now and bookmark it, because that dashboard is the home of your whole account with us:
+
+1. Talk to us in the Dashboard Chat, not email or SMS: Over the first couple weeks we train every client to drop everything inside that "Chat" tab right there — questions, your EIN/W-9 photo, certificate numbers, photos — instead of emailing or texting one person's cell. Whenever you text or email us, we'll nudge you back to look at the dashboard until the habit clicks, because in that chat there's a permanent written record and me, Jimmy, Fatih, and the whole tech team see it immediately.
+
+2. Billing & 1-Click Launch transparency: Submitting your A2P texting/EIN form triggers any remaining setup balance, while your monthly fee stays completely paused at $0 until the day you give us the thumbs-up on your new site and click our 1-button domain connect inside your dashboard to go live.
+
+3. Don't film any videos right now: Google's AI Overview box at the top of Google took roughly 80% of the clicks that used to go to regular #1–#3 websites, and it pulls about 40% of its weight from YouTube. You do NOT need to start a YouTube channel or get on a content hamster wheel. Once our keyword research finishes, we'll drop two exact word-for-word 60-second scripts into your dashboard chat with simple phone teleprompter instructions. Seriously, zero charisma, zero lighting, zero editing — you can read the scrolling words off your phone screen like a robot in your basement right after waking up! It's not for human consumption — YouTube transcribes the exact words, we wire it in a trust circle with your site, and Google's AI eats it up.
+
+Any questions at all before I let you get back to your day? Awesome — pleasure meeting you, finish up that emailed form link when you have 10 quiet minutes, and we'll see you on [Call #2 Day] to show off your new site. Talk soon!`
+          }
+        ]
+      }
+    ];
+
+    let activeTab = "all";
+    function setTab(t) {
+      activeTab = t;
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === t));
+      render();
+    }
+
+    function copyText(idxStr, btn) {
+      const el = document.getElementById("sp-" + idxStr);
+      if (!el) return;
+      navigator.clipboard.writeText(el.innerText);
+      const prev = btn.innerText;
+      btn.innerText = "✓ Copied!";
+      setTimeout(() => (btn.innerText = prev), 1500);
+    }
+
+    function esc(s) {
+      return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function render() {
+      const q = (document.getElementById("q").value || "").trim().toLowerCase();
+      const out = [];
+
+      if (activeTab === "all" || activeTab === "mistakes") {
+        const fm = MISTAKES.filter(m => !q || (m.title + " " + m.body).toLowerCase().includes(q));
+        if (fm.length) {
+          out.push(`<div class="section-card">
+            <div class="section-head">
+              <h2>Part 1 — The 4 Call #1 Mistakes Never to Make</h2>
+              <span class="badge badge-red">${fm.length} Guardrails</span>
+            </div>
+            <div class="grid-2">
+              ${fm.map(m => `<div class="mistake-card">
+                <div class="mistake-title">${esc(m.title)}</div>
+                <div class="mistake-body">${esc(m.body)}</div>
+              </div>`).join("")}
+            </div>
+          </div>`);
+        }
+      }
+
+      if (activeTab === "all" || activeTab === "points") {
+        const fp = POINTS.filter(p => !q || (p.title + " " + p.body + " " + p.q).toLowerCase().includes(q));
+        if (fp.length) {
+          out.push(`<div class="section-card">
+            <div class="section-head">
+              <h2>Part 2 — The 16 Important Things to Explain on Call #1 (And Why They Work)</h2>
+              <span class="badge badge-blue">${fp.length} Talking Points</span>
+            </div>
+            <div class="grid-2">
+              ${fp.map(p => `<div class="tp-card">
+                <div class="tp-head">
+                  <span class="tp-num">${esc(p.num)}</span>
+                  <span class="tp-q">${esc(p.q)}</span>
+                </div>
+                <div class="tp-title">${esc(p.title)}</div>
+                <div class="tp-body">${esc(p.body)}</div>
+              </div>`).join("")}
+            </div>
+          </div>`);
+        }
+      }
+
+      if (activeTab === "all" || activeTab === "script") {
+        const fb = [];
+        BEATS.forEach((b, bi) => {
+          const blocks = b.blocks.filter(bl => !q || (b.beat + " " + b.title + " " + b.note + " " + bl.label + " " + bl.text).toLowerCase().includes(q));
+          if (blocks.length) fb.push({ ...b, bi, blocks });
+        });
+        if (fb.length) {
+          out.push(`<div class="section-card">
+            <div class="section-head">
+              <h2>Part 3 — The Unified On-boarder Spoken Call #1 Script (25–30 Mins · Beats 1–5)</h2>
+              <span class="badge badge-green">${fb.length} Call Beats</span>
+            </div>
+            ${fb.map(b => `<div class="beat-card">
+              <div class="beat-top">
+                <h3 class="beat-title">${esc(b.title)}</h3>
+                <span class="badge badge-purple">${esc(b.beat)}</span>
+              </div>
+              <div class="stage-note"><strong>Cockpit Action:</strong> ${esc(b.note)}</div>
+              ${b.blocks.map((bl, bli) => `<div class="spoken-box">
+                <div class="spoken-head">
+                  <span class="spoken-lbl">${esc(bl.label)}</span>
+                  <button class="copy-btn" onclick="copyText('${b.bi}-${bli}', this)">Copy Script</button>
+                </div>
+                <div class="spoken-text" id="sp-${b.bi}-${bli}">${esc(bl.text)}</div>
+              </div>`).join("")}
+            </div>`).join("")}
+          </div>`);
+        }
+      }
+
+      document.getElementById("content").innerHTML = out.length
+        ? out.join("")
+        : `<div class="section-card"><p style="margin:0;color:var(--muted);">No matches found for "${esc(q)}".</p></div>`;
+    }
+
+    render();
+  </script>
+</body>
+</html>
