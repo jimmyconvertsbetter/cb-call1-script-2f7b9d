@@ -624,137 +624,185 @@ Any questions at all before I let you get back to your day? Awesome — pleasure
 
     const FORM_STEPS = [
       {
-        sec: "Step 0 · Before Touching Screen-Share (2–3 Mins)",
-        head: "Face-to-Face Open: 3-Call Roadmap, 'No Handcuffs', Plain A2P Draft & Two Levers",
-        why: "• 60s 3-Call Roadmap relaxes the client immediately: Today (~25m basics + email saved link) -> Build (~7 days AFTER form is finished) -> Call #2 Website Presentation (thumbs-up = 1-click launch & Month 1 starts; tweaks = Call #3 3–4d later; nothing goes live without explicit approval).\n• 'No Handcuffs / Voluntarily Pay Us' Motto: Other agencies trap people — clients own 100% of their website, phone number & leads ($1 in -> $5 back).\n• Plain A2P Draft Warning: Carrier bots legally need a plain compliance page for 5–14 days — ignore it, monthly billing stays at $0/mo until Go-Live.\n• Two Levers (as you share Screen-Share at 110%–125%): Lever 1 = Locked homepage above-the-fold converts 2–5x more visitors in the first 3 seconds; Lever 2 = Google Maps + Page 1 + AI Overview + ChatGPT ('Olympic swimmer in a kiddie pool': local bar is 3/100 -> Month 1 = 80–90).",
-        say: "Before I share my screen, quick 60-second picture: today is ~25 minutes — every question has a direct mechanical reason for Google and AI, and I'll email you this saved form link so you finish remaining details on your own time. About 7 days after you finish the form, we present your finished site on Call #2 — nothing goes live without your thumbs-up, monthly billing stays at $0 until launch, and there are zero handcuffs (you own 100% of your site, phone number, and leads). Also ignore the plain temporary carrier-compliance page if you see it — that's just for US phone-carrier bots.",
-        watch: "NEVER fire the 1-Click Google Business Request cold at Minute 1!"
+        sec: "Before Sharing Screen · 2–3 Mins",
+        head: "Before Sharing Screen — Face-to-Face Call Opener",
+        prompt: "Click the client's row on onboarding.convertsbetterhq.com -> Join Meet -> start Google Meet Recording immediately. Stay face-to-face first — never fire the 1-Click Google Business Request cold at Minute 1.",
+        reasons: [
+          "Most business owners have been burned or locked into bad contracts by past agencies, so laying out the 3-call roadmap, 100% client ownership, $0/month billing until launch, and the plain carrier-compliance draft upfront relaxes them immediately.",
+          "As you switch to Screen-Share (zoomed 110%–125%, single tab only), frame our Two Levers: locking the homepage above-the-fold turns 2x–5x more visitors into leads in the first 3 seconds, while our founders Edward and Fatih's enterprise SEO engineering puts an 'Olympic swimmer in a local kiddie pool' where local competitors sit around 3 out of 100."
+        ],
+        say: "\"Before I share my screen, let me give you the quick 60-second picture so there are zero surprises. Today is about 25 minutes — every box has a direct mechanical purpose for Google and AI, and we'll just lock in the main basics together, then I'll email you this saved link so you can finish remaining details at your own pace. About 7 days after you finish the form, we present your finished website on Call #2: nothing ever goes live without your thumbs-up, and if you want tweaks we make them and do a quick Call #3. Also, our whole motto is zero handcuffs — you own 100% of your website, phone number, and leads, and monthly billing stays at $0 until launch, because we want you paying us voluntarily each month as $1 turns into $5. One quick heads-up: while US phone carriers review your texting registration over the next 5 to 14 days, our system puts up a plain temporary compliance page strictly for carrier bots — if you stumble across it, ignore it completely, that's not your real website.\""
       },
       {
-        sec: "Section 1 · ConvertsBetter New Client Intake Form",
+        sec: "Section 1 · New Client Intake Form",
         head: "1 — Public Business Name",
-        why: "• Google Maps and AI search are machines that check whether the website and Google Business Profile match 1-to-1 character-for-character.\n• Does NOT need to match their IRS legal LLC name, but every letter and '&' vs 'and' between website and GBP must be identical.\n• Once matched 1-to-1, it must 'marinate in Google's brain for 30 days' before Google Maps unlocks full ranking trust (while website/AI pages start climbing right away).",
-        say: "Q1 is the exact public business name you want customers seeing — it doesn't need to match your IRS legal LLC name, what matters is that your website and Google Business match 1-to-1 on every single character. Once we lock that in, it marinates in Google's brain for 30 days so Google Maps unlocks full trust — so please don't edit your business name or hours inside Google Business yourself once we lock it.",
-        watch: "Warn the client NOT to tweak their GBP name or hours themselves after Call #1 (resets the 30-day trust clock)."
+        prompt: "\"The public business name you want customers to see on Google My Business and on your website. This does NOT have to match your IRS EIN real registered business.\"",
+        reasons: [
+          "Google Maps and AI search require an exact 1-to-1 character-for-character match between the website and Google Business Profile ('&' vs. 'and', punctuation, hours, and founding year).",
+          "Once locked 1-to-1, it must marinate in Google's brain for 30 days before Google Maps unlocks full ranking trust (while website and AI pages climb right away) — any manual edit by the client resets that clock."
+        ],
+        say: "\"Q1 is the exact public business name you want customers seeing — it doesn't have to match your IRS legal LLC name, what matters is matching your website and Google Business 1-to-1 on every single character. Once we lock this in, it marinates in Google's brain for 30 days to unlock Google Maps trust — so please don't edit your name or hours inside Google Business yourself once we set it.\""
       },
       {
-        sec: "Section 1 · ConvertsBetter New Client Intake Form",
+        sec: "Section 1 · New Client Intake Form",
         head: "2 — Show Your Street Address Publicly?",
-        why: "• Hiding a real staffed shop, clinic, or office address crashes Google Maps rankings overnight (Top 3 -> #20+). Only true home-based or mobile-only businesses hide their street address.\n• Even when a home-based business chooses 'No - hide our street address', we still need their registered business address privately for Google Business and IRS A2P texting compliance.\n• Multiple suites (e.g. 600-2 vs 600-6) must match their official IRS tax document and Google Maps.",
-        say: "On Q2 — do customers ever visit your shop or office in person, or are you strictly mobile / home-based? Because if you have a real staffed location, keeping your street address visible is huge for Google Maps — hiding a real shop tanks Maps visibility. And let's confirm your exact suite number matches your IRS tax document.",
-        watch: "NEVER select 'No - hide our street address' on a real staffed shop/clinic; NEVER use a PO Box; NEVER mix a home card-billing address into their public shop address."
+        prompt: "\"(even if 'no,' we still need your registered business address to put privately inside Google My Business) · Yes - customers visit our shop or office / No - hide our street address · Business Street Address\"",
+        reasons: [
+          "Hiding a real staffed shop, clinic, or office address crashes Google Maps rankings overnight (only true home-based or mobile-only businesses hide their street address, and never use a PO Box or mix in a home credit-card billing address).",
+          "If their building has multiple suites (e.g., 600-2 vs. 600-6), verify which exact suite appears on their official IRS tax document and Google Maps."
+        ],
+        say: "\"On Q2 — do customers ever visit [Street Address] in person, or are you strictly mobile / home-based? Keeping a real staffed shop or office address public is huge for Google Maps visibility, and let's confirm your exact suite number matches your official IRS tax paperwork.\""
       },
       {
-        sec: "Section 1 · ConvertsBetter New Client Intake Form",
+        sec: "Section 1 · New Client Intake Form",
         head: "3 — Current Website & Other Domains",
-        why: "• Zero Lost Rankings: Before switching DNS live, we deep-scan Google, ChatGPT, Claude, and Grok for every URL their current website already ranks for and inherit/redirect every single link so zero existing traffic is lost.\n• Old Domains: Redirecting past .com domains carries over historical domain authority and cleans up old broken/conflicting listings still indexed on Google.\n• E-Commerce Separation: Shopify / online product catalogs dilute local service Google Maps rankings, so we keep online stores separate with a clean link out.",
-        say: "On Q3 — before we ever switch your site live, we scan Google, ChatGPT, Claude, and Grok for every link your current site already ranks for and carry all of them over so you never lose existing traffic. Besides this domain, did you ever own any older website domains in the past so we can redirect their authority over too?",
-        watch: "Check GBP doesn't use http:// or a redirect URL, and remind (if asked) that we don't set up or manage Shopify stores."
+        prompt: "\"List your current website and any other domains you own or have owned in the past.\"",
+        reasons: [
+          "Before switching DNS live, our system deep-scans Google, ChatGPT, Claude, and Grok to carry over every existing ranking URL (plus 301 redirects from any older .com domains they owned) so zero existing traffic is lost.",
+          "Keep Shopify or online merch stores on a separate domain with a clean link out (we don't set up or manage Shopify stores, and product catalogs dilute local service Google Maps rankings)."
+        ],
+        say: "\"On Q3 — before launch, we scan Google, ChatGPT, Claude, and Grok for every link your current site already ranks for and carry all of them over so you never lose existing traffic. Besides [currentdomain.com], did you ever own any older website domains in the past so we can redirect their authority over too?\""
       },
       {
-        sec: "Section 1 · ConvertsBetter New Client Intake Form",
+        sec: "Section 1 · New Client Intake Form",
         head: "4 — Best Phone Number To Send Your New Leads To?",
-        why: "• Zero Disruption: We NEVER port or touch their existing main/800 phone number — regulars keep calling it normally.\n• Dedicated Owned A2P Number ('The Filter'): Website & GBP display a carrier-approved local number owned 100% by them that forwards instantly to multiple phones (800 line, front desk, owner cell, sales rep).\n• Powers 3 Automations: (1) Under-1-Minute Speed-to-Lead (2010 MIT study = 4x close rate): ~45s owner-style text with a deliberate typo + 30s '*sorry, haven't had enough coffee today haha' correction so leads stop calling 4 competitors (zero clunky Day-1 AI chatbot; custom AI booking only at Month 3–4 once trained on real chats); (2) Instant Missed-Call Text-Back; (3) 1-Click Request Review 12-month drip.",
-        say: "Q4 is whichever phone numbers you want calls and texts forwarded to — front desk, 800 line, cell, or multiple staff phones. Your current number stays 100% untouched; we never port a working line. Your website uses a carrier-approved local number YOU own that forwards instantly so three automations work: (1) our 45-second text reply (MIT found <60s closes 4x more leads, with a tiny deliberate typo + '*haven't had enough coffee haha' correction 30s later so they stop calling competitors); (2) missed-call text-back; and (3) a 1-click review drip.",
-        watch: "If trial-forwarding into a client's GoHighLevel ads bot, give the honest third-party AI conversion disclaimer."
+        prompt: "\"(you can set multiple numbers for you and your staff, and you can adjust this later) · Forward Incoming Calls To / Forward Incoming Text Messages (SMS) To\"",
+        reasons: [
+          "We never port or touch their existing business/800 phone number — instead, their website displays a carrier-approved local number owned 100% by them that forwards instantly to as many phones (800 line, front desk, cell, sales rep) as they want.",
+          "Routing through that owned number powers our 3 core automations (we skip clunky Day-1 AI chatbots — custom AI booking is only offered at Month 3–4 once trained on real lead conversations; give the third-party AI disclaimer if trial-forwarding to a client's GoHighLevel bot)."
+        ],
+        say: "\"Q4 is whichever phone numbers you want new calls and texts forwarded to — front desk, an 800 line, your cell, or multiple staff phones. Your existing number stays 100% untouched; your new site displays a dedicated carrier-approved local number YOU own that forwards instantly so three automations work automatically: (1) our 45-second text reply — MIT found replying under 60 seconds closes 4x more leads, and we even include a tiny deliberate typo plus a '*sorry, haven't had enough coffee today haha' correction 30 seconds later so buyers know a real human got them and stop calling 4 competitors; (2) instant missed-call text-back when you're busy; and (3) a 1-click review drip in your dashboard.\""
       },
       {
-        sec: "Section 1 · ConvertsBetter New Client Intake Form",
-        head: "5 — Your Personal Cell Phone (+ Monthly 3 Photos & Reviews)",
-        why: "• Direct emergency backup contact + once-a-month SMS asking for 3 fresh photos taken live on site.\n• Why 3 Fresh Live Photos/Month: Bulk-uploading 15–20 archive photos weekly triggers Google spam filters, whereas 3 fresh live smartphone photos once a month carry real GPS + timestamp metadata proving real-world activity.\n• Review Velocity Tie-In: 1–2 fresh weekly reviews beats stagnant 700-review competitors after the 30-day match locks (>90d regulars clicking 'Edit' refreshes review as brand-new; customer on-site photo of wall/ceiling/foot adds GPS proof) + free policy-violating fake 1–2★ takedowns for active clients.",
-        say: "Q5 is your direct cell for backup contact — and once a month our system texts you for 3 fresh photos taken live on site (don't pull old archive photos or dump 20 a week; 3 live photos a month carries real GPS and timestamp proof). Same with Google reviews: 1 to 2 fresh reviews a week beats 700 stale reviews — especially with an on-site customer photo or old regulars clicking 'Edit' on >90-day reviews. Also, do you have any fake or non-customer 1- or 2-star reviews right now? We handle policy-violating takedowns free for active clients.",
-        watch: "Check GBP photo count first — our system auto-pulls real GBP photos, so only chase upfront build photos if BOTH old site & GBP lack real images."
+        sec: "Section 1 · New Client Intake Form",
+        head: "5 — Your Personal Cell Phone",
+        prompt: "\"This is just for us to contact you directly in case we can't reach you anywhere else. Once a month we also ask you to upload 3x photos of your business location so we can publish them on Google My Business, which greatly helps your Google Maps rankings!\"",
+        reasons: [
+          "Bulk-uploading 15–20 archive photos weekly triggers Google spam filters, whereas 3 fresh photos taken live on site once a month carry real smartphone GPS + timestamp metadata proving active real-world business. (Our build system auto-pulls existing real GBP photos, so only request upfront build photos if both their old site and GBP lack real images.)",
+          "Tie in Google review velocity right here: 1–2 fresh weekly reviews beats 700 stale reviews (never blast full lists Day 1 or use 1–3★ review-gating), regulars older than 90 days clicking Edit refreshes their review as brand-new, on-site customer photos add GPS proof, and we remove rule-breaking fake 1–2★ reviews free for active clients."
+        ],
+        say: "\"Q5 is your direct cell for backup contact — and once a month our system texts you for 3 fresh photos taken live on site (don't use old archive photos or dump 20 a week; 3 live smartphone photos once a month carries real GPS and timestamp proof for Google Maps). Same with Google reviews: 1 to 2 new reviews a week leapfrogs stale 700-review competitors — especially if customers attach a quick on-site photo or old regulars click 'Edit' on reviews older than 90 days. Also, do you have any fake or non-customer 1- or 2-star reviews right now? We handle policy-violating takedown filings free for active clients.\""
       },
       {
-        sec: "Section 1 · ConvertsBetter New Client Intake Form",
+        sec: "Section 1 · New Client Intake Form",
         head: "6 — What Are Your Weekly Business Hours?",
-        why: "• Even a 30-minute discrepancy or formatting mismatch between website hours and Google Business hours registers as a machine trust mismatch.\n• Feeds Google's top-7 'Openness' ranking factor — leaving a 2nd office location with blank hours tanks Maps rankings.",
-        say: "Let's confirm your exact weekly hours in Q6 — for every location if you have more than one — so your website and Google Business match 1-to-1 down to the minute.",
-        watch: "Never leave a 2nd location with blank hours, and remind them not to edit GBP hours manually without telling us in Chat."
+        prompt: "\"We need precise operating hours so we can populate your website and your Google My Business accurately.\"",
+        reasons: [
+          "Even a 30-minute mismatch between website hours and Google Business hours breaks 1-to-1 machine trust, and leaving a 2nd office location with blank hours hurts Google's top-7 Openness ranking factor."
+        ],
+        say: "\"Let's confirm your exact weekly hours in Q6 — for every location if you have more than one — so your website and Google Business match 1-to-1 down to the minute.\""
       },
       {
-        sec: "Section 1 · ConvertsBetter New Client Intake Form",
+        sec: "Section 1 · New Client Intake Form",
         head: "7 — Which Cities Do You Want Customers From?",
-        why: "• Dedicated Local Area Pages (1 Page = 1 Area Search): Locks their #1 main priority city first, plus up to 8 highest-value / most affluent surrounding towns or suburbs.\n• Hard Geo-Fence Exclusions: Explicitly asking which towns or neighborhoods they DO NOT want prevents wasted drives and bad-fit leads.",
-        say: "In Q7, [Main City] is your #1 priority. Outside of [Main City], what are the top 5 to 8 surrounding towns or suburbs where your best, highest-value customers come from? And flip side: are there any nearby towns or neighborhoods you explicitly DO NOT want to drive to or get calls from so we exclude them?",
-        watch: "Prune any pre-filled outlying towns the owner doesn't want to drive to."
+        prompt: "\"Main city first, then up to 8 additional locations (towns, cities, regions, zip codes, neighborhoods, anything) where you want to capture clients from.\"",
+        reasons: [
+          "Dedicated suburb pages rank across their service radius starting with their #1 main city plus up to 8 highest-value surrounding towns — while explicitly excluding unwanted neighborhoods prevents wasted drives."
+        ],
+        say: "\"In Q7, [Main City] is your #1 priority — outside of [Main City], what are the top 5 to 8 surrounding towns or suburbs where your best, highest-value customers come from? And are there any nearby towns or neighborhoods you explicitly DO NOT want to drive to or get calls from so we exclude them?\""
       },
       {
         sec: "Section 2 · Services, Prices & Booking",
         head: "8 — Your Services & Prices",
-        why: "• Why Order Matters (1 + 8 = 9 GBP Categories): Google Business gives 1 primary + 8 secondary = 9 literal keyword categories. Dumping 20 services on Day 1 looks like spam, so we ask for their Top 3 profit-per-hour services in their own words and attack in waves via a Search Volume × Profit Matrix (pausing in Maintenance Mode if they hit 80% capacity).\n• Why Public Prices Win Google & ChatGPT ('Hydrating' AI): Even when a buyer searches '[service] near me' without asking price, Google AI Overview & ChatGPT recommend businesses with structured real-world pricing tables over competitors hiding everything. Prices sit in clean service tables (not '$50,000 UPFRONT' on the hero), while private packages & 20% phone-close discounts stay OFF-site.",
-        say: "Right now in your own words: what are your Top 3 services that make you the most profit for the least time? Google Business gives 9 literal keyword categories (1 primary + 8 secondary), so we attack in waves starting with your biggest profit winners (and hold you in Maintenance Mode if you ever hit 80% capacity). Now why Q8 asks for honest price ranges or minimums: Google AI and ChatGPT recommend businesses with real local pricing tables even when buyers don't search by price. It sits in a clean service table — never '$50,000 UPFRONT' on the top banner — while private packages and 20% phone-close discounts stay OFF the site. Are you comfortable having public-safe price ranges like that online on the site?",
-        watch: "ALWAYS ask explicit verbal permission: 'Are you comfortable having these price ranges public-facing online on the site?'"
+        prompt: "\"List your services in order from #1 most important down. For each service, add the price, price range, or 'Quote only'. We publish these numbers on your new website to add 'trust' to Google's impression of you, so make sure you are comfortable having them online...\"",
+        reasons: [
+          "Google Business allows 9 keyword categories (1 primary + 8 secondary), so dumping 20 services on Day 1 looks like spam — we prioritize their Top 3 profit-per-hour services in waves using a Search Volume × Profit Matrix (and pause expansion in Maintenance Mode if they hit 80% capacity).",
+          "Structured public price tables ($65–$85, $2,800–$6,000, or minimum fee) 'hydrate' Google AI Overview and ChatGPT so AI recommends them even when buyers search '[service] near me' without asking price — keeping private packages and 20% phone-close discounts off-site, and always asking explicit verbal permission to display public-safe ranges."
+        ],
+        say: "\"On Q8, you can fill out the full list on the emailed link — right now in your own words, what are your Top 3 services that make you the most profit for the least time? Google Business gives 9 keyword categories (1 primary + 8 secondary), so we attack in waves starting with your top money-makers — and if you ever hit 80% capacity, tell us and we'll hold you in Maintenance Mode. Now on pricing: Google AI and ChatGPT recommend businesses with real local pricing tables even when buyers don't search by price. It sits in a clean service table for Google and AI's eyes — never '$50,000 UPFRONT' on the top banner — while private packages and 20% phone-close discounts stay completely OFF the site. Are you comfortable having public-safe price ranges like that online?\""
       },
       {
         sec: "Section 2 · Services, Prices & Booking",
         head: "9 — New-Customer Offer (Optional)",
-        why: "• A small evergreen first-time offer or consultation ranks for first-time buyer searches without hurting margins (unlike big 20% ad coupons that attract bargain hunters).\n• Anchoring High-Ticket Consults: Upgrading a weak 'Free 15-min consult' to 'Free 30- or 60-Minute Initial Consultation ($300 Value)' makes it feel substantial.",
-        say: "Q9 — do you have a simple evergreen first-time offer or free estimate/consultation? If you do a free consult on a high-ticket service, let's anchor its real dollar value — like 'Free 30-Minute Initial Consultation ($300 Value)' — so buyers take it seriously.",
-        watch: "Keep 20% off paid-ad coupons and temporary flash promos off the main website."
+        prompt: "\"Any first-time discount, free consultation, or free estimate? Leave blank if none.\"",
+        reasons: [
+          "A simple evergreen first-time offer or consultation helps capture 'first-time / consultation / estimate' buyer searches and lifts conversion without hurting margins (while big 20% off ad coupons stay off-site).",
+          "\"Free 30- or 60-Minute Initial Consultation ($300 Value)\" makes a high-ticket consultation feel substantial and high-trust rather than a throwaway 15-minute sales call."
+        ],
+        say: "\"Q9 — do you have a simple evergreen first-time offer or free estimate/consultation? Even something small that doesn't touch your margin helps convert first-time visitors — and if you do a free consult, let's anchor its real dollar value, like 'Free 30-Minute Initial Consultation ($300 Value),' so buyers take it seriously.\""
       },
       {
         sec: "Section 2 · Services, Prices & Booking",
         head: "10 — What Do You NOT Offer? (Optional)",
-        why: "• Stops ONYX from ever writing pages/copy that attract unwanted services, unaccepted insurances, or red-flag callers.\n• Release Valve: Giving an instant off-ramp ('if nothing jumps out right away, leave blank') keeps the call moving smoothly.",
-        say: "Q10 — any services competitors do that you DO NOT offer, or red-flag callers you never want? Literally just whatever jumps to mind right away — if nothing comes to mind immediately, leave it blank, we're good.",
-        watch: "Separate Hard Exclusions (zero calls wanted) from unlisted referral services."
+        prompt: "\"If nothing comes to mind, just leave blank. But sometimes some of our clients very clearly know they do NOT want to offer a certain type of service, or work with customers from a certain city, etc.\"",
+        reasons: [
+          "Stops our build system from ever creating pages that attract unwanted jobs, unaccepted insurance, or red-flag callers — paired with an instant release valve so owners don't stall trying to invent answers."
+        ],
+        say: "\"Q10 — any services competitors do that you DO NOT offer, or red-flag callers you never want? Literally just whatever jumps to mind right away — if nothing comes to mind immediately, leave it blank, we're good.\""
       },
       {
         sec: "Section 2 · Services, Prices & Booking",
         head: "11 — Do You Have an Online Booking System Right Now?",
-        why: "• 'We Never Interrupt a Functioning System': Existing Calendly, JaneApp, Vagaro, Acuity, Mindbody, Square, or POS booking calendars stay 100% untouched.\n• Speed + Lead Capture First: Heavy third-party <script>/<iframe> booking or calculator embeds slow load speed and hurt Google rankings — our fast form captures the lead first (triggering <1m text-back) and links cleanly out via button with zero passwords needed!",
-        say: "Q11 — if customers book online through JaneApp, Vagaro, Acuity, Mindbody, Square, or Calendly, we never interrupt a working system. Our form captures the lead first so our 1-minute text runs, and links cleanly out to your booking calendar — zero passwords needed and zero heavy third-party scripts slowing down your pages.",
-        watch: "Never promise embedded third-party booking/calculator scripts on pages — always clean button/text links out."
+        prompt: "\"Yes - customers can book online / No - we book by phone, text, or quote form · I have my public booking link / I know the booking software name (Calendly, JaneApp, Vagaro, Square, etc.)\"",
+        reasons: [
+          "Embedding heavy third-party <script> or <iframe> booking/calculator widgets slows load speed and hurts Google rankings — capturing the lead first (so the <1m text fires) and linking cleanly out via button preserves ~0.4s speed and never interrupts their working calendar or requires passwords."
+        ],
+        say: "\"Q11 — if customers book online through JaneApp, Vagaro, Acuity, Mindbody, Square, or Calendly, we never interrupt a working system. Our form captures the lead first so our 1-minute text runs, and links cleanly out to your public booking page with zero passwords needed and zero heavy third-party scripts slowing down your site.\""
       },
       {
         sec: "Section 3 · Licenses, Team & Your Business",
         head: "12 — Exact Year Business Was Founded",
-        why: "• '2016' vs. '10 Years Ago' Calendar-Flip Mismatch: If a site says '10 years ago' in 2026 and GBP says '2016', on January 1, 2027 '10 years ago' means 2017 to machines — instant mismatch! Exact 4-digit years never drift.\n• Must match state LLC formation records (keep personal trade experience separate if LLC is newer).",
-        say: "Q12 is the exact 4-digit year the business opened — like 2016 instead of '10 years ago,' so it never drifts into a mismatch with Google when the calendar flips on January 1st.",
-        watch: "Never claim '15+ years in business' if state LLC records show 2023 (frame as 'Founded 2023 · 15+ years owner experience')."
+        prompt: "\"Exact Year Business Was Founded\"",
+        reasons: [
+          "Writing '10 years ago' in 2026 drifts to mean 2017 on January 1, 2027 while Google Business still says 2016 — exact 4-digit years never drift (and must match state LLC records, framing older personal trade experience separately if the LLC is newer)."
+        ],
+        say: "\"Q12 is the exact 4-digit year the business opened — like 2016 instead of '10 years ago,' because '10 years ago' turns into a machine mismatch with Google the day the calendar flips on January 1st.\""
       },
       {
         sec: "Section 3 · Licenses, Team & Your Business",
         head: "13 — Official Business Licenses, Team Members & Real-World Credentials",
-        why: "• Highest-Leverage Box on the Form (1-Hop Outbound Verification): Google & AI bots click ONE hop out to third-party registries you can't edit. Plain-text 'License #1234' means nothing — hyperlinking '#1234' 1 hop out to a state board, NPI/Bar/CPA, BBB, Chamber, manufacturer list, or even a $25 30-min community college course / $5 club carries the EXACT same verification weight as a Harvard diploma!\n• Stricter 'Your Money or Your Life' proof bar for medical/dental/chiro/med spa/legal/CPA.\n• Full Staff Legal Names + LinkedIn: Real legal first & last names matching certificates + LinkedIn profiles (trusted equally by Google due to passport/camera anti-bot ID checks).",
-        say: "Q13 is arguably the highest-leverage box on the whole form. When Google and AI bots scan your page, they click ONE hop out to registries you don't edit. Typing 'License #1234' in plain text does nothing — hyperlinking #1234 one hop out to a state board, NPI, BBB, Chamber, or even a $25 30-minute community college certificate carries the EXACT same weight to Google as a Harvard diploma! Also list every current team member's real legal first and last name matching their certificates, plus LinkedIn profiles (trusted because of LinkedIn's ID checks).",
-        watch: "NEVER call Q13 links 'backlinks'! Call them 1-hop outbound verification links."
+        prompt: "\"1. Business License Numbers, State/Board Registry IDs, Certifications, Memberships & Awards · 2. Owner & Key Staff Members to Feature Online (+ Add Verification Link / + Add Another Team Member)\"",
+        reasons: [
+          "Google and AI bots verify real-world authority by clicking 1 hop out to third-party registries the owner cannot edit (never call these 'backlinks'!) — hyperlinking '#1234' one hop out to a state board, NPI/Bar/CPA, BBB, Chamber, manufacturer list, or even a $25 community college course carries the exact same machine weight as a Harvard diploma.",
+          "Health, legal, and CPA firms face Google's stricter 'Your Money or Your Life' proof bar, and LinkedIn is the one user-editable profile Google trusts equally because of LinkedIn's passport/camera anti-bot ID checks (collect every current employee's real legal first & last name matching their certificates)."
+        ],
+        say: "\"Q13 is arguably the highest-leverage box on the whole form. When Google and AI bots scan your page, they click ONE hop out to third-party registries you don't edit — typing 'License #1234' in plain text means nothing, whereas hyperlinking #1234 one hop out to a state board, NPI, BBB, Chamber, or even a $25 30-minute community college certificate carries the exact same verification weight to Google as a Harvard diploma! Also list every current team member's real legal first and last name matching their certificates, plus LinkedIn profiles, which Google trusts heavily because of LinkedIn's ID checks.\""
       },
       {
         sec: "Section 3 · Licenses, Team & Your Business",
-        head: "14 — Owner Brain Dump: Real Customer Stories, Your Process & What Only You Know",
-        why: "• Beats Generic 'AI Slop': The web is flooded with generic AI copy. Real pro trade lingo, 2–3 rescued-job stories, exact equipment/brands, warranties, and local code/climate quirks prove real-world expertise to Google and ChatGPT.\n• Big Microphone Button on Emailed Link: Auto-saves every 15s (even if phone dies) so they talk for 2–3 mins unpolished instead of typing.",
-        say: "On the link I'm emailing you, Q14 has a big microphone button that auto-saves every 15 seconds. Just tap the mic and talk for 2–3 minutes in raw trade terminology — don't polish it for customers! Share 2 or 3 tough jobs another company messed up that you solved, exact brands/equipment you use, and local quirks only a pro knows — our system turns that raw gold into clean pages.",
-        watch: "Coach them NOT to sound rehearsed or customer-facing — raw pro lingo wins."
+        head: "14 — Owner Brain Dump: Real Customer Stories, Your Process & What Only You Know (Optional)",
+        prompt: "\"2 or 3 memorable customer wins or tough jobs another company messed up that you solved · Specific equipment, brands, software, warranties, or step-by-step methods · Local details only a pro in your area knows · Monthly capacity limits\"",
+        reasons: [
+          "With the web flooded with generic AI copy, unpolished trade terminology, real rescued-job stories, specific equipment/brands, and local quirks prove genuine practitioner expertise to Google and ChatGPT — and the Q14 microphone button auto-saves every 15 seconds so zero typing is needed."
+        ],
+        say: "\"On the saved link I'm emailing you, Q14 has a big microphone button that auto-saves every 15 seconds. Just tap the mic and talk for 2 to 3 minutes in your raw trade lingo — don't polish it for customers! Share 2 or 3 tough jobs another company messed up that you solved, exact brands or equipment you use, and local quirks only a pro knows — our system turns that raw gold into clean pages.\""
       },
       {
         sec: "Section 3 · Licenses, Team & Your Business",
         head: "15 — IRS EIN Letter or Confirmation (+ Click 'Email Form Link to Client')",
-        why: "• Character-for-Character Carrier Match: Mobile carriers reject typed digits over tiny punctuation differences ('LLC' vs 'L.L.C.'), causing 2-week delays. A photo/PDF of their IRS EIN letter (CP-575 / 147C) or signed W-9 matches government records exactly.\n• Proactive 30–40% Routine Resubmit Heads-Up: ~30–40% of A2P filings get a random first-try carrier rejection — warning upfront keeps clients calm (never billed early).\n• Email Form Link to Client: Keeps call to 25–30m, auto-saves with zero password, and starts our ~7-day build clock once they finish the form.",
-        say: "Q15 is a clear photo or PDF of your IRS EIN letter (CP-575 or 147C) or a signed W-9 so phone carriers match your legal name and address character-for-character (heads-up: ~30–40% get a routine first-try carrier resubmit — nothing wrong, never billed early). Boom — I just clicked Email Form Link to Client: zero password needed, everything we typed is saved. Finish those last items today or tomorrow because our ~7-day build starts once that form is finished.",
-        watch: "Never accept verbal or typed 9-digit EINs alone — always get an IRS letter or signed W-9 photo/PDF."
+        prompt: "\"Upload a photo, screenshot, or PDF of your IRS EIN confirmation letter (CP 575 or 147C) for business texting registration.\"",
+        reasons: [
+          "US telecom carriers reject typed digits over tiny punctuation differences ('LLC' vs. 'L.L.C.'), so an actual photo/PDF of their IRS EIN letter (CP-575 / 147C) or signed W-9 prevents 2-week delays — and warning upfront that ~30–40% of A2P filings get a routine first-try carrier resubmit keeps clients relaxed.",
+          "Clicking 'Email Form Link to Client' at the bottom auto-saves everything with zero password required, and our ~7-day build clock starts once they finish submitting the form."
+        ],
+        say: "\"Q15 is a clear photo or PDF of your IRS EIN letter (CP-575 or 147C) or a signed W-9 so US phone carriers match your legal name and address character-for-character — and heads-up, ~30 to 40% of the time carriers do a routine first-try resubmit for random compliance reasons, nothing wrong and you're never billed early. I just clicked Email Form Link to Client — zero password needed, everything we typed is saved. Try to finish those last details today or tomorrow because our ~7-day build starts once that form is finished.\""
       },
       {
-        sec: "Step 4 · Switch to Manager View (Stop Screen-Share First!)",
-        head: "Manager Controls — Send 1-Click Google Business Request & Kick Old Agencies",
-        why: "• Zero-Password, 5-Second Official Google Access: Sends Google's official Approve email from welcome@convertsbetter.com straight to their Gmail hint (xx...@gmail.com) — zero menu-digging on screen-share!\n• Remove Old SEO Agencies & Backlink Blasts: Cheap outsourced agency backlinks poison the domain and fight our setup.\n• Smooth Launch Check: Confirm domain registrar (GoDaddy/Namecheap/Spaceship) & Google/M365 vs HostGator cPanel email (Fatih protects cPanel email before Go-Live).",
-        say: "I just sent an official 1-click Google Business request for [Business Name] at [Street Address] to your [xx...@gmail.com] inbox — open Gmail and tap Approve, and my screen turns green in 5 seconds! Also, if any old SEO agency is still under Google Business 'People and access,' remove them right now and stop any backlink blasts. And quick check for next week: is your domain on GoDaddy/Namecheap, and is email on Google/Microsoft or HostGator cPanel?",
-        watch: "Stop Google Meet screen-sharing (or use an unshared window) BEFORE clicking Manager! Repeat via Change Profile for 2nd locations/practitioners."
+        sec: "Right After Q15 · Manager View",
+        head: "Manager Controls — Send 1-Click Google Business Profile Request",
+        prompt: "Stop Google Meet screen-sharing first (or use an unshared tab) -> switch top toggle to Manager -> check Business Name + Street Address (Change Profile for 2nd locations/practitioners) -> click Send 1-Click Google Business Request.",
+        reasons: [
+          "Sends Google's official approval email straight to their Gmail (xx...@gmail.com) in 5 seconds with zero passwords and zero menu-digging — while kicking out old SEO agencies stops cheap outsourced backlink blasts from poisoning the domain, and checking domain registrar + HostGator cPanel email lets Fatih protect custom email before Go-Live."
+        ],
+        say: "\"I just sent an official 1-click Google Business request for [Business Name] at [Street Address] to your [xx...@gmail.com] inbox — open Gmail and tap Approve, and my screen turns green in 5 seconds! Also, remove any old SEO agency from Google Business 'People and access' right away and tell them to stop any backlink blasts so cheap links don't poison your domain. Quick check for Launch Day next week: is your domain on GoDaddy or Namecheap, and is your email on Google/Microsoft or HostGator cPanel? No passwords needed — Fatih protects custom cPanel email before we switch live.\""
       },
       {
-        sec: "Step 5A · Back on Screen-Share (Bottom of Form)",
+        sec: "Right After Q15 · Back on Screen-Share",
         head: "Schedule Next Call (Same Google Meet Room) -> 2. Website Presentation",
-        why: "• Locks a hard deadline for our build team & SEO QC (+1 day to finish form + ~7 days build = ~7–8 days out).\n• Clicking 'Client Time' -> '+7 Days' -> 'Move Meet -> 2. Website Presentation (45 min)' updates their existing calendar invite in-place and keeps the exact same Google Meet room.",
-        say: "Let's lock in Call #2 right now so our build team has a hard deadline to present your finished site. Giving you today/tomorrow to finish that form plus 7 days for our build — looking at [Day, Date] at [Time] your time, how does that work? Awesome — I just updated this exact calendar invite, so same Google Meet link.",
-        watch: "Backup self-serve reschedule link if they ever need to check their calendar later: https://convertsbettermeet.com/2"
+        prompt: "Client Time -> +7 Days (~7–8 days out) -> pick white Open slot -> click Move Meet -> 2. Website Presentation (45 min) (backup link: https://convertsbettermeet.com/2).",
+        reasons: [
+          "Gives our build team and SEO QC (Rod) a hard deadline (+1 day for form completion + 7 days build) and updates their existing calendar invite in-place so the exact same Google Meet room is reused."
+        ],
+        say: "\"Let's lock in Call #2 right now so our build team has a hard deadline to present your finished site. Giving you today/tomorrow to finish that form plus 7 days for our build — how does [Day, Date] at [Time] your time work? Awesome — I just updated this exact calendar invite, so same Google Meet link.\""
       },
       {
-        sec: "Step 5B · Anything Extra & 60-Second Close",
-        head: "Anything Extra + Bookmarking clients.convertsbetter.com & 2× 60s Video Scripts",
-        why: "• Dashboard Chat Habit: Dropping every question, EIN/W-9 photo & certificate in clients.convertsbetter.com Chat gives Jimmy, Fatih & tech an instant permanent written record.\n• Two-Step Billing Transparency: Setup balance bills on A2P submission; monthly fee stays $0 until they approve their finished website & click 1-Button Domain Connect.\n• Two 60s 'Read Like a Robot' YouTube Scripts: Google AI Overview pulls ~40% weight from YouTube transcripts — don't film unscripted videos or start a YouTube channel; read our two scrolling word-for-word scripts off your phone in 2 minutes!",
-        say: "Last 60 seconds — open https://clients.convertsbetter.com from chat and bookmark it: (1) Use the Chat tab for everything so our whole team sees it immediately; (2) Monthly billing stays paused at $0 until you approve your finished website and click 1-button domain connect; (3) Don't film any videos yet — after keyword research, we drop two word-for-word 60-second scripts in your dashboard chat with a phone teleprompter guide (zero charisma needed, read like a robot in 2 minutes!).",
-        watch: "Post-call: click 'End meeting for all', leave 'Mark Onboarding Complete' unchecked until all 15 questions are submitted, and click 'Upload Call' for ONYX!"
+        sec: "Right After Q15 · 60-Second Close",
+        head: "Anything Extra & clients.convertsbetter.com Close",
+        prompt: "Paste https://clients.convertsbetter.com in Google Meet chat and have them bookmark it (post-call: End meeting for all -> leave Mark Onboarding Complete unchecked until form submitted -> click Upload Call for ONYX).",
+        reasons: [
+          "Centralizes all files/questions in one permanent written Dashboard Chat seen immediately by Jimmy, Fatih, and tech; confirms Two-Step Billing (setup balance on A2P submission, $0/month until they approve the site & click 1-Button Domain Connect); and stops unscripted video filming because Google AI Overview pulls ~40% of its weight from YouTube transcripts using our two word-for-word 60-second scripts."
+        ],
+        say: "\"Last 60 seconds — open https://clients.convertsbetter.com from chat and bookmark it: (1) Drop every question, EIN/W-9 photo, and certificate inside the Chat tab instead of email or SMS so our whole team sees it immediately; (2) Submitting A2P triggers any remaining setup balance, while monthly billing stays paused at $0 until you approve your new site and click 1-button domain connect; (3) Don't film any videos yet — Google's AI Overview pulls ~40% of its weight from YouTube, so once keyword research finishes we'll drop two exact word-for-word 60-second scripts in your chat with a free phone teleprompter guide. Zero charisma or editing needed — read it like a robot in two minutes! See you on [Call #2 Day]!\""
       }
     ];
 
@@ -783,27 +831,27 @@ Any questions at all before I let you get back to your day? Awesome — pleasure
       const out = [];
 
       if (activeTab === "form" || activeTab === "all") {
-        const ff = FORM_STEPS.filter(f => !q || (f.sec + " " + f.head + " " + f.why + " " + f.say + " " + f.watch).toLowerCase().includes(q));
+        const ff = FORM_STEPS.filter(f => !q || (f.sec + " " + f.head + " " + f.prompt + " " + f.reasons.join(" ") + " " + f.say).toLowerCase().includes(q));
         if (ff.length) {
           out.push(`<div class="section-card">
             <div class="section-head">
-              <h2>Onboarding Call Form Step-by-Step Reasons (1 – 15 + Schedule Next Call &amp; Close)</h2>
-              <span class="badge badge-green">${ff.length} Form Headings</span>
+              <h2>Onboarding Call Form — Step-by-Step Reasons (1 – 15 + Schedule Next Call &amp; Close)</h2>
+              <span class="badge badge-green">${ff.length} Sections</span>
             </div>
             ${ff.map((f, fi) => `<div class="beat-card">
               <div class="beat-top">
                 <h3 class="beat-title">${esc(f.head)}</h3>
                 <span class="badge badge-blue">${esc(f.sec)}</span>
               </div>
-              <div class="tp-body" style="white-space:pre-line;"><strong style="color:#93c5fd;">Why We Need This (The Reason):</strong>\n${esc(f.why)}</div>
+              <div style="font-size:12.5px;color:#94a3b8;font-style:italic;">Form Prompt: ${esc(f.prompt)}</div>
+              ${f.reasons.map(r => `<div class="tp-body" style="color:#e2e8f0;">${esc(r)}</div>`).join("")}
               <div class="spoken-box">
                 <div class="spoken-head">
-                  <span class="spoken-lbl">What to Explain to the Client</span>
-                  <button class="copy-btn" onclick="copyText('fm-${fi}', this)">Copy Explanation</button>
+                  <span class="spoken-lbl">Spoken Line</span>
+                  <button class="copy-btn" onclick="copyText('fm-${fi}', this)">Copy</button>
                 </div>
                 <div class="spoken-text" id="sp-fm-${fi}">${esc(f.say)}</div>
               </div>
-              <div class="stage-note"><strong>Watch-Out on This Step:</strong> ${esc(f.watch)}</div>
             </div>`).join("")}
           </div>`);
         }
